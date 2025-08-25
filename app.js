@@ -20,7 +20,7 @@ const limiter = rateLimit({
 app.use(express.static(path.join(__dirname, 'public')));
 app.use(morgan('dev'));
 app.use(express.json());
-app.use(limiter);
+//app.use(limiter);
  
 //Routes
 app.use("/api/files", fsTransferRouter);
